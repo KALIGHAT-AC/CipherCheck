@@ -18,6 +18,7 @@ load_dotenv()
 @asynccontextmanager
 async def lifespan(app: FastAPI):
     """Load the password wordlist into memory once at startup."""
+    print(f"[startup] CORS allowed origins: {allowed_origins}")
     wordlist_path = os.getenv("WORDLIST_PATH", "./data/common_passwords.txt")
     app.state.dictionary_engine = DictionaryAttackEngine(wordlist_path)
     print(f"[startup] Loaded {len(app.state.dictionary_engine.passwords):,} passwords into dictionary engine.")
