@@ -1,7 +1,8 @@
 import { useState, useCallback } from "react";
 import axios from "axios";
 
-const API_URL = "/api/analyze-password";
+const API_BASE_URL = import.meta.env.VITE_API_BASE_URL?.replace(/\/+$/, "") || "";
+const API_URL = `${API_BASE_URL}/api/analyze-password`;
 
 /**
  * usePasswordAnalysis

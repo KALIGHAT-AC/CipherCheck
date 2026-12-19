@@ -240,7 +240,7 @@ A MongoDB database or other external database is not required by the current imp
 ### 1. Clone the repository
 
 ```bash
-git clone <YOUR_REPOSITORY_URL>
+git clone https://github.com/KALIGHAT-AC/CipherCheck
 cd PasswordChecker_v2
 ```
 
