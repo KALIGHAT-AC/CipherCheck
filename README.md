@@ -241,7 +241,7 @@ A MongoDB database or other external database is not required by the current imp
 
 ```bash
 git clone https://github.com/KALIGHAT-AC/CipherCheck
-cd PasswordChecker_v2
+cd CipherCheck
 ```
 
 ### 2. Configure the backend
